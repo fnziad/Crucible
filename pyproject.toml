@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crucible"
+version = "0.1.0"
+description = "Heat-test every app or research idea before AI writes line 1 — dual-track pre-build protocol for engineering and scientific/ML research."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Fahad Nadim Ziad" }
+]
+keywords = ["agent-protocol", "pre-build", "autoresearch", "claude-code", "codex", "antigravity", "agentskills"]
+dependencies = []
+
+[project.scripts]
+crucible = "tools.crucible:main"
