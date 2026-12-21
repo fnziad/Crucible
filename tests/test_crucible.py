@@ -125,6 +125,7 @@ class TestCrucible(unittest.TestCase):
         self.assertEqual(code, 0)
         payload = json.loads(out)
         self.assertEqual(payload["status"], "healthy")
+        self.assertTrue(payload["checks"][".agents/skills/crucible/references/00-spark-ideas.md"])
         today_iso = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
         self.assertEqual(payload["utc_date"], today_iso)
         self.assertNotEqual(payload["utc_date"], "2026-11-11")
@@ -134,6 +135,7 @@ class TestCrucible(unittest.TestCase):
             self.assertEqual(bcode, 0)
             self.assertIn(today_iso, bout)
             self.assertIn("engineering | research", bout)
+            self.assertIn("Gate 0 Spark", bout)
 
     def test_02_init_engineering_and_readonly_repo_scan(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

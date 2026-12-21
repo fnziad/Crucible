@@ -4,8 +4,8 @@ Turn the vetted plan into a lightweight starter brain inside the target repo so 
 
 ## 1. Author Tailored Project Skills (`<run_dir>/skills/`)
 
-Write **2–4 short, stack-specific skills** (under ~60 lines each, clean YAML `name` + `description` frontmatter — zero generic fluff):
-- **Engineering examples:** `<project>-testing`, `<project>-db-migrations`, `<project>-security`.
+- **Tiny projects (1–5 files, like a single skill or small script):** Write **0 extra custom meta-skills** unless genuinely needed — do not invent build skills just to tick a box.
+- **Larger apps / stacks:** Write **2–4 short, stack-specific skills** (under ~60 lines each, clean YAML `name` + `description` frontmatter — zero generic fluff), e.g., `<project>-testing`, `<project>-db-migrations`, or `<project>-security`.
 - **Research note:** Crucible automatically exports `experiment-ratchet` and `paper-writing-integrity` on `--track research`, plus `results.tsv` and `.licenses/DATA_AND_API_TERMS.md`. Only add files in `<run_dir>/skills/` when customizing those or adding domain skills (e.g., `bio-dataset-qc` or `colab-run-budget`).
 - **Workflow distillation** *(borrowed from `google-deepmind/science-skills`)*: Whenever a repeatable multi-step lab/build command works cleanly, save it as a short `SKILL.md` so future sessions don't re-figure it out.
 
@@ -23,15 +23,15 @@ Check:
 - On `research` track: `frozen_files` is set and **zero** tasks overlap any frozen file.
 - Review `warnings` (expired `recheck_after`) and `parallel_waves`.
 
-## 3. Get Explicit User Sign-Off
+## 3. Get Explicit User Sign-Off (Plain English Only)
 
-Present a short recap:
-- Track + **verdict** + top existing alternative/baseline.
-- **Subscription & compute playbook** + `recheck_after` date.
-- **v1 scope** vs. **`DO NOT BUILD IN V1`** (+ `frozen_files` on research track).
-- **Task waves** and target export path.
+Keep task IDs, wave names, and file rules inside the saved run folder — in chat, give a **short, plain everyday English recap**:
+- **Decision:** Whether to build, shrink, fork, reproduce first, or skip — and the top existing alternative.
+- **Plan & cost:** Which existing subscription(s) cover it and when to re-check (`recheck_after`).
+- **What's in vs. what's left out** (+ which data/eval files stay locked on research runs).
+- **Build steps:** 2–5 short one-line steps and the exact target folder.
 
-Ask plainly: **"Ready for me to export this starter brain into `<target_dir>` and start `TASK-01`?"**
+Ask plainly: **"Ready for me to set up `<target_dir>` and start step 1?"**
 
 ## 4. Export Safely
 

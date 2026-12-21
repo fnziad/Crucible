@@ -21,9 +21,13 @@ Keep both engineering builds and scientific experiments lean, testable, and impo
 4. **Validity, seeds & shortcut checks:** Number of seeds, leakage assertions, and confounder checks required before making claims.
 5. **Hard `DO NOT BUILD IN V1` list:** Cut dashboards, multi-GPU wrappers, or extra ablations until the core signal beats the baseline cleanly.
 
-## Vertical-Slice Tasks (`tasks.json`)
+## Right-Size the Ceremony
 
-4–10 bounded tasks, each fitting **one focused coding session**:
+Match the task list size to the actual project — never overbuild paperwork for something tiny:
+- **Tiny projects (1–5 files, e.g. a pure Markdown skill, single script, or small prompt pack):** **2–3 simple tasks**, no extra test frameworks or heavy ceremony.
+- **Standard apps or research studies:** **4–10 bounded tasks**, each fitting one focused coding session.
+
+## Vertical-Slice Tasks (`tasks.json`)
 
 ```json
 [

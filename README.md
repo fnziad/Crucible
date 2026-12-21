@@ -2,19 +2,22 @@
 
 **Heat-test every app or research idea before AI writes line 1.**
 
-AI coding agents rush straight into generating 40 files of bloated code — or launching leaky ML experiments with made-up claims. **Crucible** is a tiny, zero-dependency, file-based **5-gate pre-build protocol** (with a stdlib Python helper) built to run inside **Antigravity, Claude Code, OpenAI Codex, Gemini CLI, Cursor, and OpenCode**.
+AI coding agents rush straight into generating 40 files of bloated code — or launching leaky ML experiments with made-up claims. **Crucible** is a tiny, zero-dependency, file-based pre-build protocol (**optional Gate 0 Idea Spark -> Gates 1–5 Vet, Route & Export**, with a stdlib Python helper) built to run inside **Antigravity, Claude Code, OpenAI Codex, Gemini CLI, Cursor, and OpenCode**.
+
+It keeps technical structure strict inside saved files while talking to you in **short, plain everyday English**, pausing after Gate 2 for your nod, and right-sizing small projects so tiny tools never get buried in ceremony.
 
 No web app. No `node_modules`. No paid API keys required.
 
-## Two Built-In Tracks
+## Full Flow (Optional Gate 0 + Two Tracks)
 
-| Gate | `--track engineering` | `--track research` |
+| Step | `--track engineering` | `--track research` |
 | --- | --- | --- |
-| **1. Interview (`01-BRIEF.md`)** | Real pain, smallest v1, explicit cuts, hardware & subscriptions | Falsifiable hypothesis, dataset/splits/leakage risks, target venue, GPU/Colab budget, kill criteria |
-| **2. Live Check (`02-RESEARCH.md`, `02-VERDICT.md`)** | GitHub repos, SaaS, Reddit, HN, Issues -> `BUILD` / `FORK_OR_WRAP` / `SHRINK_SCOPE` / `SKIP` | arXiv, OpenAlex, Papers With Code, prior code & shortcut warnings -> `RUN_EXPERIMENTS` / `REPRODUCE_FIRST` / `PIVOT_HYPOTHESIS` / `SKIP` |
-| **3. Subscriptions (`03-SUBSCRIPTION-PLAYBOOK.md`)** | Flat-rate plan routing (e.g. ChatGPT Plus \$20 + Claude Pro \$20), quota rules, `recheck_after` | Adds Colab Pro / cloud GPU vs. laptop RAM routing + literature/writing role split |
-| **4. Blueprint (`04-PLAN.md`, `tasks.json`)** | Simple stack, `DO NOT BUILD IN V1`, bounded tasks | **Mandatory `frozen_files:` lock** (blocks tasks overlapping eval/data paths!), simple baseline first, git-ratchet plan |
-| **5. Starter Brain (`crucible export`)** | `AGENTS.md` (4 coding guardrails), `CLAUDE.md`, `GEMINI.md`, `docs/`, `docs/tasks/`, custom skills | Adds **frozen-eval lock in `AGENTS.md`**, `results.tsv`, `.licenses/DATA_AND_API_TERMS.md`, `experiment-ratchet`, and `paper-writing-integrity` skills |
+| **0. Spark Ideas *(optional)*** | Turn a random curiosity or learning note into 1–2 grounded project ideas, skill-gap bridge & 48-hour micro-test (`[UNVERIFIED]` when offline) | Same — tuned for real datasets, publishable gaps, hardware fit & 48-hour micro-test |
+| **1. Interview (`01-BRIEF.md`)** | Real pain, smallest working version, cuts, hardware & subscriptions *(skips answers from Gate 0)* | Falsifiable hypothesis, dataset/splits/leakage risks, target venue, GPU/Colab budget, kill criteria |
+| **2. Live Check (`02-RESEARCH.md`, `02-VERDICT.md`)** | GitHub repos, SaaS, Reddit, HN, Issues -> `BUILD` / `FORK_OR_WRAP` / `SHRINK_SCOPE` / `SKIP` *(brief check-in pause!)* | arXiv, OpenAlex, Papers With Code, prior code & shortcut warnings -> `RUN_EXPERIMENTS` / `REPRODUCE_FIRST` / `PIVOT_HYPOTHESIS` / `SKIP` *(brief check-in pause!)* |
+| **3. Subscriptions (`03-SUBSCRIPTION-PLAYBOOK.md`)** | Flat-rate plan routing (e.g. ChatGPT Plus \$20 + Claude Pro \$20 + Google AI Pro \$20), quota rules, `recheck_after` | Adds Colab Pro / cloud GPU vs. laptop RAM routing + literature/writing role split |
+| **4. Blueprint (`04-PLAN.md`, `tasks.json`)** | Simple stack, `DO NOT BUILD IN V1`, right-sized tasks (2–3 for tiny projects) | **Mandatory `frozen_files:` lock** (blocks tasks overlapping eval/data paths!), simple baseline first, git-ratchet plan |
+| **5. Starter Brain (`crucible export`)** | `AGENTS.md` (4 coding guardrails), `CLAUDE.md`, `GEMINI.md`, `docs/`, `docs/tasks/`, optional custom skills | Adds **frozen-eval lock in `AGENTS.md`**, `results.tsv`, `.licenses/DATA_AND_API_TERMS.md`, `experiment-ratchet`, and `paper-writing-integrity` skills |
 
 ## Install & Use Anywhere
 
@@ -31,6 +34,7 @@ ln -sfn /path/to/Crucible/tools/crucible.py ~/.local/bin/crucible
 ```
 
 ### Example Prompts
+- **Spark an Idea (Gate 0):** *"Use Crucible Gate 0: I'm learning [topic/note]. Help me find 1–2 real, usable project or research ideas that fit my skills and laptop."*
 - **Engineering:** *"Run Crucible (engineering track) on my idea: [pitch]. I have ChatGPT Plus (\$20) and Claude Pro (\$20). Don't write code yet."*
 - **Research:** *"Run Crucible (research track) on this ML/bio hypothesis: [idea]. I have Colab Pro and an 8 GB MacBook. Don't start training yet."*
 

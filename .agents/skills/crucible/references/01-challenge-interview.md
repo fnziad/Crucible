@@ -5,16 +5,18 @@ Do not cheerlead a rough pitch. Act like a sharp senior engineer or advisor who 
 ## Rules
 
 - Keep it to **1–2 short rounds** (max 5–6 tight questions per round).
+- **Skip anything already answered** in Gate 0 or the user's first message — never re-ask the same question twice.
+- **Talk in plain everyday English.** Skip heavy PM terms like *"v1 versioning"*, *"vertical-slice"*, or *"success rubric"* — say *"smallest working version"* and *"how we'll test it works"* instead.
 - If the user points at an existing repo, run `crucible init ... --repo <path>` first so you inspect its real files and manifests instead of asking redundant questions.
 
 ## Engineering Track Checklist
 
 1. **Real pain & user:** Who hits this problem, how often, and what messy workaround do they use right now?
-2. **Smallest real v1:** Which **3–5 core behaviors** prove v1 genuinely works?
-3. **Explicit cuts:** What tempting extras wait for v2 (auth tiers, mobile app, billing, admin dashboard, AI chat wrapper)?
+2. **Smallest working version:** Which **3–5 core things** prove it genuinely works?
+3. **What to leave out for now:** What tempting extras can wait (auth tiers, mobile app, billing, admin dashboard, AI chat wrapper)?
 4. **Hard limits:** Laptop RAM/OS, weekly hours, hosting budget, privacy rules (local-only vs. cloud).
-5. **Active flat-rate AI subscriptions:** Exact plans owned right now (e.g., ChatGPT Plus \$20, Claude Pro/Code \$20, Antigravity, Colab Pro, local `llama.cpp`) and quota pain points.
-6. **Success check:** How will we test in real life that v1 beat doing nothing or an existing tool?
+5. **Active flat-rate AI subscriptions:** Exact plans owned right now (e.g., ChatGPT Plus \$20, Claude Pro/Code \$20, Google AI Pro \$20, Antigravity, Colab Pro, local `llama.cpp`) and quota pain points.
+6. **Real-world check:** How will we prove this beats doing nothing or using an existing tool?
 
 ## Research Track Checklist
 

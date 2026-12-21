@@ -31,6 +31,7 @@ REQUIRED_REPO_FILES = [
     "CLAUDE.md",
     "GEMINI.md",
     ".agents/skills/crucible/SKILL.md",
+    ".agents/skills/crucible/references/00-spark-ideas.md",
     ".agents/skills/crucible/references/01-challenge-interview.md",
     ".agents/skills/crucible/references/02-live-reality-check.md",
     ".agents/skills/crucible/references/03-subscription-routing.md",
@@ -718,6 +719,7 @@ def cmd_boot(runs_dir: Path) -> int:
         f"Crucible v{VERSION} | UTC: {now_utc.date().isoformat()} | Local: {now_local.strftime('%Y-%m-%d %H:%M %Z')}",
         f"Live research window: last 6 months (since {research_since}) | Default recheck_after: {recheck_default}",
         f"Tracks: engineering | research | Root: {REPO_ROOT}",
+        "Flow: Gate 0 Spark (optional) -> Gates 1-5 Vet & Export",
     ]
 
     found_runs: List[str] = []

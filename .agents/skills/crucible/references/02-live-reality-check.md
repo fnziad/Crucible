@@ -26,4 +26,11 @@ Check the real world **as of today** (using the window printed by `crucible boot
 
 - Include **at least 2 distinct real `https://` URLs** (aim for 4–8 strong primary sources) with dates (`YYYY-MM` or `YYYY-MM-DD`).
 - Separate **Verified Facts** (docs, commits, papers, pricing, measured runs) from **Dev Opinions / Unverified Claims** (Reddit/HN posts, unreproduced papers).
-- Never invent URLs, DOIs, stars, or benchmarks. If web search is unavailable, say so and ask the user for links.
+- **Never quote unverified numbers:** Do **not** cite GitHub star counts, download counts, or paper metrics from search snippets unless you checked them directly on the primary repo or paper page — otherwise skip the number and just share the link.
+- Never invent URLs, DOIs, stars, or benchmarks. If web search is unavailable, say so clearly, mark unverified claims `[UNVERIFIED]`, and ask the user for links.
+
+## Mandatory Check-In After Gate 2
+
+**Stop right after writing `02-RESEARCH.md` and `02-VERDICT.md`.** Do **not** rush straight into Gates 3–5 in the same message. Share a short **3–5 line plain-English check-in**:
+- What already exists (top 1–3 links) and the honest **verdict**.
+- If the verdict is `SHRINK_SCOPE`, `FORK_OR_WRAP`, `PIVOT_HYPOTHESIS`, or `SKIP`, explain what to cut/fork/change and wait for the user's yes before building the full plan and task list.
